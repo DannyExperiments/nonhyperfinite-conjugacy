@@ -1,5 +1,6 @@
 # Nonhyperfinite Conjugacy of Finitely Generated Discrete Subgroups
 
+[![Lean · alternating torus shears](https://github.com/DannyExperiments/nonhyperfinite-conjugacy/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/nonhyperfinite-conjugacy/actions/workflows/lean.yml)
 [![Repository verification](https://github.com/DannyExperiments/nonhyperfinite-conjugacy/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/nonhyperfinite-conjugacy/actions/workflows/verify.yml) · [![Replay verification](https://github.com/DannyExperiments/nonhyperfinite-conjugacy/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/nonhyperfinite-conjugacy/actions/workflows/replay.yml) · [![PDF build](https://github.com/DannyExperiments/nonhyperfinite-conjugacy/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/nonhyperfinite-conjugacy/actions/workflows/pdf.yml)
 [![DOI](visualization/version-doi.svg)](https://doi.org/10.5281/zenodo.24624846)
 
@@ -24,3 +25,7 @@ Embed a torus point as the offset of the height-one slice of a translation latti
 The internal audit verifies the subgroup family, Chabauty continuity, exact conjugacy test, free group action and finite-class boundary argument. A standard-library exact replay checks 729 rational lattice coordinates under a shear and a lift change. [Replay instructions](REPRODUCIBILITY.md) · [Math audit](audits/public_safe_reports/MATHEMATICAL_AUDIT.md) · [Literature audit](audits/public_safe_reports/LITERATURE_AUDIT.md)
 
 The result addresses the existential question. The full Borel degree of ambient conjugacy, minimal dimension and restrictions to semisimple ambient groups remain outside its scope.
+
+## Lean verification
+
+Over the real plane, every nonzero integral power of either shear carries the opposite open cone into its own cone. Lean proves that every alternating word of the displayed odd form moves each vector in the starting cone. The general free-subgroup argument, measured torus action, Borel reduction and nonhyperfiniteness remain in the paper. [Source and replay](formalization/README.md)

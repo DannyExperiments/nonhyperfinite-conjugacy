@@ -4,4 +4,4 @@ Yes. In a connected six-dimensional Lie group, the standard integral action on t
 
 The result addresses the existential question. The full Borel degree of ambient conjugacy, minimal dimension and restrictions to semisimple ambient groups remain outside its scope.
 
-The proof and literature review were internal. The project has no Lean verification or external peer review to cite.
+The proof and literature review were internal. Lean verifies alternating shear words on the specified cone. External peer review is pending.
