@@ -1,0 +1,21 @@
+{
+  "title": "Nonhyperfinite Conjugacy of Finitely Generated Discrete Subgroups",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "DannyExperiments"
+    }
+  ],
+  "keywords": [
+    "Borel reducibility",
+    "essential hyperfiniteness",
+    "discrete subgroups",
+    "Lie groups",
+    "subgroup conjugacy",
+    "Chabauty topology",
+    "torus action"
+  ],
+  "description": "Can conjugacy on finitely generated discrete subgroups of a Lie group fail essential hyperfiniteness? Yes. In a connected six-dimensional Lie group, the standard integral action on the two-torus reduces continuously to conjugacy on a family of rank-three free abelian subgroups.\n\nEmbed a torus point as the offset of the height-one slice of a translation lattice. The common height-zero slice forces each conjugating matrix to preserve the integer lattice. On the torus, two integer shears generate a free group and almost every orbit has a four-regular tree graph. The boundary of each finite class obstructs hyperfiniteness.\n\nBergfalk and Smythe analyze all discrete subgroups of semisimple groups and give an eventual-equality lower bound for finitely generated Kleinian groups. Dougherty, Jackson and Kechris supply the characterization of hyperfiniteness used here. The new step is the continuous finite-generation encoding and full ambient conjugacy computation.\n\nThe internal audit verifies the subgroup family, Chabauty continuity, exact conjugacy test, free group action and finite-class boundary argument. A standard-library exact replay checks 729 rational lattice coordinates under a shear and a lift change. The proof received an independent internal check. It has no Lean formalization or external peer-review record.\n\nThe result addresses the existential question. The full Borel degree of ambient conjugacy, minimal dimension and restrictions to semisimple ambient groups remain outside its scope.\n\nThe catalog project attributes the supplied proof to ChatGPT Astra 6.2 (OpenAI). The preserved packets contain no per-run model execution receipt. GPT-6.2 Sol (OpenAI) examined the primary literature and prepared the supporting evidence in OpenAI Codex. OpenAI Codex also assisted with the independent mathematical audit, manuscript, visual guide and replays. DannyExperiments is the organizational citation identity.\n\nThe deposit contains the paper, matching TeX, bibliography, citation metadata, checksum ledger and complete evidence ZIP."
+}

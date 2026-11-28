@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conjugating the height slices</title>
+<style>
+body{margin:0;background:#f5f0e7;color:#17363a;font:17px/1.55 system-ui}main{max-width:720px;margin:auto;padding:1.4rem}button{font:inherit;padding:.55rem .9rem;margin:.2rem;border:1px solid #12655d;border-radius:.45rem;color:inherit;background:#fff}button[aria-pressed=true]{color:#fff;background:#12655d}svg{display:block;width:100%;height:auto;background:#fff;border-radius:.7rem}h1{font-size:clamp(1.6rem,5vw,2.6rem);line-height:1.1}
+</style>
+<main><h1>Conjugating the height slices</h1>
+<p>Follow the horizontal shear U(x,y)=(x+2y,y) on a lattice with a height-zero basis and a shifted height-one slice.</p>
+<div><button type="button" data-mode="0" aria-pressed="true">Show Hₓ</button><button type="button" data-mode="1" aria-pressed="false">Apply U</button></div>
+<svg viewBox="0 0 640 340" role="img" aria-label="Finite windows of height-zero and height-one slices"><g font-size="18" fill="#17363a"><text x="20" y="33">Height 1 · shifted coset</text><text x="20" y="195">Height 0 · integer lattice</text></g><g id="marks"></g></svg>
+<p id="explanation" aria-live="polite"></p>
+<p>The illustration displays the points indexed by z∈{−2,…,2}×{−1,0,1} at j=0 and 1. Each full slice is z+jv over all integer z. At height zero the shear permutes the full lattice, although the selected window moves. At height one it sends the shift from (1/3,1/4) to (5/6,1/4).</p></main>
+<script>
+const marks = document.querySelector('#marks');
+const explanation = document.querySelector('#explanation');
+function draw(mode) {
+  marks.replaceChildren();
+  for (const j of [0,1]) {
+    for (let a=-2;a<=2;a++) for (let b=-1;b<=1;b++) {
+      const x=a+j/3, y=b+j/4;
+      const circle=document.createElementNS('http://www.w3.org/2000/svg','circle');
+      circle.setAttribute('cx',320+56*(x+2*mode*y));
+      circle.setAttribute('cy',(j ? 109 : 269)-36*y);
+      circle.setAttribute('r',a===0&&b===0 ? 8 : 4);
+      circle.setAttribute('fill',j ? '#ae4b30' : '#12655d');
+      marks.append(circle);
+    }
+  }
+  explanation.textContent=mode ? 'After the shear: z becomes Uz and the distinguished shift is (5/6, 1/4).' : 'Before the shear: the distinguished height-one shift is (1/3, 1/4).';
+  document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.mode)===mode));
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>draw(+b.dataset.mode));
+draw(0);
+</script></html>

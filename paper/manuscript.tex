@@ -1,0 +1,60 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\renewcommand{\bibliofont}{\normalsize}
+\DeclareMathSizes{9}{9}{8}{8}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{11}{11}{8}{8}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\newtheorem{theorem}{Theorem}
+\title{Nonhyperfinite Conjugacy of Finitely Generated Discrete Subgroups}
+\author{DannyExperiments}
+\date{28 November 2026}
+\begin{document}
+\begin{abstract}
+We answer Question 17 of Bergfalk and Smythe by exhibiting a connected six-dimensional Lie group whose conjugacy relation on finitely generated discrete subgroups is not essentially hyperfinite. The standard integral linear action on the two-torus reduces continuously to conjugacy on a family of subgroups isomorphic to \(\mathbb Z^3\).
+\end{abstract}
+\maketitle
+
+\begin{theorem}
+Let \(G=(\mathbb R^2\times\mathbb R)\rtimes\mathrm{SL}_2(\mathbb R)\), with the linear factor acting on the first two coordinates and fixing the third. Conjugacy of finitely generated discrete subgroups of \(G\) is not essentially hyperfinite.
+\end{theorem}
+
+Bergfalk and Smythe ask for such an example in \cite[Question 17, p.~106]{BS}. Essential hyperfiniteness means Borel reducibility to a hyperfinite countable Borel equivalence relation. By the Dougherty--Jackson--Kechris characterization \cite[Theorems 5.1 and 7.1]{DJK}, every such relation reduces to eventual equality \(E_0\) on \(2^{\mathbb N}\), and a countable Borel equivalence relation that reduces to \(E_0\) is hyperfinite.
+
+\section{A continuous reduction}
+For \(x=[v]\in T^2=\mathbb R^2/\mathbb Z^2\), put
+\[
+H_x=\{(z+jv,j):z\in\mathbb Z^2,\ j\in\mathbb Z\}
+\]
+inside the normal translation group. An integral change of lift is absorbed by \(z\). The three columns \((e_1,0),(e_2,0),(v,1)\) form a real basis, so \(H_x\) is a closed discrete rank-three lattice in the translation group. It is therefore closed and discrete in \(G\) as well. The ambient group has dimension six and is connected since its factors are connected. For \(\mathrm{SL}_2(\mathbb R)\), polar decomposition gives a path to the identity through rotations and positive definite determinant-one matrices.
+
+For \(x_i\to x\), choose local lifts \(v_i\to v\). For each fixed \((z,j)\), the corresponding point of \(H_{x_i}\) converges to a point of \(H_x\), and this gives every point of \(H_x\). Conversely, any convergent sequence of points from a subsequence of the \(H_{x_i}\) has bounded integral height \(j\) and bounded integer shift \(z\). Passing to a further subsequence fixes both indices. The limit belongs to \(H_x\). This is the sequential criterion for Chabauty convergence. The resulting map is continuous as a map into the subspace of finitely generated discrete subgroups.
+
+Conjugation of a translation \((w,t)\) by any element of \(G\) with linear part \(A\) sends it to \((Aw,t)\), since the translation parts cancel. Consequently a conjugacy \(H_x\to H_y\) must send the common height-zero slice \(\mathbb Z^2\times\{0\}\) onto itself, forcing \(A\in\mathrm{SL}_2(\mathbb Z)\). The height-one slice is \(v+\mathbb Z^2\) in horizontal coordinates, so this same conjugacy gives \(Ax=y\) on the torus. Conversely, any integral \(A\) with \(Ax=y\) sends each height slice onto the corresponding slice and thus conjugates the subgroups. This is a Borel reduction for full ambient conjugacy.
+
+\section{The obstruction on the torus}
+Let \(U=\left(\begin{smallmatrix}1&2\\0&1\end{smallmatrix}\right)\) and \(V=\left(\begin{smallmatrix}1&0\\2&1\end{smallmatrix}\right)\). On the real projective line every nonzero power of \(U\) maps \(X_-=\{|x_1|<|x_2|\}\) into \(X_+=\{|x_1|>|x_2|\}\); every nonzero power of \(V\) does the reverse. Indeed \(|x_1+2kx_2|\ge 2|k||x_2|-|x_1|>|x_2|\) on \(X_-\); exchange coordinates for \(V\). The free-product ping-pong lemma yields \(F=\langle U,V\rangle\cong F_2\). Explicitly, any reduced word can be cyclically reduced. If it has even syllable length, conjugating by a suitably chosen power of the first factor makes it begin and end in that factor, with neither end canceled. The word then sends the other region into the first region. A one-syllable word is nonidentity as well.
+
+The torus action preserves Haar probability \(\mu\). For \(A\in F\setminus\{I\}\), a nonzero integer row of \(A-I\) defines a surjective torus character. Every fixed point of \(A\) lies in its Haar-null kernel. Countably many such exclusions give an invariant conull Borel set \(X\) where the action is free.
+
+Suppose the orbit relation of \(F\) on \(X\) is exhausted by increasing finite Borel equivalence relations \(E_i\). Each orbit has a four-regular tree as its graph under \(U,U^{-1},V,V^{-1}\). Write \(b_i(x)\) for the number of generator edges from \(x\) leaving \([x]_{E_i}\). Every finite class of size \(s\) induces a forest with at most \(s-1\) edges. The sum of \(b_i\) over the class is thus at least \(4s-2(s-1)\ge 2s\).
+
+The class average has the same integral as \(b_i\). To see this, express the average as a sum over \(g\in F\) of
+\[
+\frac{\mathbf 1_{\{x\,E_i\,gx\}} b_i(gx)}{|[x]_{E_i}|}.
+\]
+Use invariance to change variables \(y=gx\) in each term and use equality of class sizes for each contributing pair. For fixed \(y\), exactly \(|[y]_{E_i}|\) terms contribute, by freeness. Nonnegativity justifies the interchange of sum and integral. Therefore \(\int b_i\,d\mu\ge 2\) for all \(i\). Since all four neighbors eventually lie in the class, \(b_i\to0\) pointwise. Dominated convergence contradicts this bound.
+
+An exhaustion of the \(\mathrm{SL}_2(\mathbb Z)\) orbit relation on \(T^2\) would give one for \(F\) on \(X\) by restriction and intersection. The integral orbit relation is consequently nonhyperfinite. It is a countable Borel equivalence relation. Any reduction of the target conjugacy relation to \(E_0\) would compose with the map above, contradicting the hyperfiniteness characterization. This proves the theorem.
+
+\paragraph{Scope and credit.}
+The contribution is the continuous finite-generation encoding and the exact ambient conjugacy computation. It establishes the existential statement of Question 17. The public proof candidate was recovered from the catalog packet and independently checked and prepared for release with OpenAI Codex. Model provenance and review scope are recorded in the companion repository.
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

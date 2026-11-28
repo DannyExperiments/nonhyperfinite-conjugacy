@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the archived version of this work."
+type: software
+title: "Nonhyperfinite Conjugacy of Finitely Generated Discrete Subgroups"
+authors:
+  - name: "DannyExperiments"
+version: "1.0.0"
+repository-code: "https://github.com/DannyExperiments/nonhyperfinite-conjugacy"
+doi: "10.5281/zenodo.24624846"
+keywords:
+  - "Borel reducibility"
+  - "essential hyperfiniteness"
+  - "discrete subgroups"
+  - "Lie groups"
+  - "subgroup conjugacy"
+  - "Chabauty topology"
+  - "torus action"

@@ -1,0 +1,2 @@
+Verified 729 exact slice transports and changes of lift.
+The rational example illustrates conjugacy and may have stabilizers.
